@@ -28,10 +28,11 @@
       "Focus crossover so the low end can stay dry",
       "Delay-based vibrato in parallel with Shift",
       "Warmth stage: Body, Tone, Drive",
-      "Factory and user presets from the panel: Save As…, swipe to rename or delete",
+      "18 factory presets in six groups, plus user presets: Save, Save As…, swipe to rename or delete",
       "Two panel finishes — Field Green and Slate — with a rotary selector on the panel",
       "IN/OUT LED level ladders in the header",
-      "Factory presets and a built-in demo host",
+      "A built-in demo host",
+      "Zero latency: the dry signal is never delayed, so host delay compensation keeps the track in time",
       "Works in GarageBand, Logic for iPad, AUM, Loopy Pro, and other AUv3 hosts"
     ]
   }
@@ -289,6 +290,13 @@
       padding: 24px 28px;
     }
     .preset h3 { font-size: 0.95rem; font-weight: 600; margin-bottom: 6px; }
+    .preset-group {
+      display: block;
+      font-size: 0.68rem; font-weight: 600;
+      letter-spacing: 0.08em; text-transform: uppercase;
+      color: var(--secondary);
+      margin-bottom: 4px;
+    }
     .preset p { font-size: 0.85rem; color: var(--secondary); line-height: 1.6; }
 
     .hosts-section { background: var(--bg2); padding: 80px 0; }
@@ -447,7 +455,7 @@
         <div class="step-num">The breeze</div>
         <span class="step-icon">◇</span>
         <h3>Easy. Always been there.</h3>
-        <p>Matching pitch, short delays, a darker top. The namesake — that unhurried doubled voice the whole plug-in is named for. Start on <strong>Default</strong>.</p>
+        <p>A few cents either side, short delays, a gently darker top. The namesake — that unhurried doubled voice the whole plug-in is named for. Load <strong>JJ Breeze</strong>.</p>
       </div>
       <div class="step">
         <div class="step-num">Moon</div>
@@ -572,7 +580,7 @@
       <div class="feature">
         <span class="feature-icon">↔</span>
         <h3>Link Pitch and Delay</h3>
-        <p>On iOS, link L and R so one drag keeps the offset. Double-tap a knob for its default. Tap the LED readout to type a value. Vertical drag is coarse; horizontal is fine.</p>
+        <p>On iOS, link L and R so one drag keeps the offset; the links are saved with your project. Double-tap a knob for its default. Tap the LED readout to type a value. Vertical drag is coarse; horizontal is fine.</p>
       </div>
       <div class="feature">
         <span class="feature-icon">○</span>
@@ -587,7 +595,7 @@
       <div class="feature">
         <span class="feature-icon">≡</span>
         <h3>Presets from the panel</h3>
-        <p>The preset window is the whole workflow: tap it for factory and user presets, <strong>Save As…</strong> to keep the current knobs, and swipe a user preset left to rename or delete it. A dot next to the name lights when you have edited a preset.</p>
+        <p>The preset window is the whole workflow: factory presets grouped by use, each with a line on what it does, and your own below them. <strong>Save</strong> writes back into the loaded user preset, <strong>Save As…</strong> keeps a new one, and a swipe left renames or deletes. A dot next to the name lights when you have edited a preset; tap it to go back.</p>
       </div>
       <div class="feature">
         <span class="feature-icon">▮▮▮</span>
@@ -604,39 +612,97 @@
   <div class="container">
     <div class="section-eyebrow">Factory presets</div>
     <h2 class="section-title">Start from a sound, not a blank panel</h2>
-    <p class="section-sub">Same recall in the panel’s preset window and in the host. <strong>Save As…</strong> keeps your own next to the factory ones; swipe one left to rename or delete it.</p>
+    <p class="section-sub">Same recall in the panel’s preset window and in the host. Eighteen starting points in six groups — Start, Vocal, Width, Character, Echo, FX. <strong>Save As…</strong> keeps your own next to them; swipe one left to rename or delete it.</p>
     <div class="preset-list">
       <div class="preset">
-        <h3>Default</h3>
-        <p>The breeze: matching +300 cents, short delays, all three sections on. The easy doubled voice.</p>
+        <span class="preset-group">Start</span>
+        <h3>Init</h3>
+        <p>Pitch and Delay at 0, Mix at 0, Vibrato and Warmth off. The dry signal, ready to dial in from scratch.</p>
       </div>
       <div class="preset">
-        <h3>Stereo Width</h3>
-        <p>Opposite-sign pitch for a classic wide micro-shift, still with a light swirl and warmth.</p>
-      </div>
-      <div class="preset">
+        <span class="preset-group">Vocal</span>
         <h3>JJ Moon</h3>
-        <p>The dark, rolling one. Matching pitch, lazy vibrato, Warmth on. Start here for that late vocal.</p>
+        <p>The dark, rolling one. Matching +300 cents, lazy vibrato, Warmth on. A new instance starts here.</p>
       </div>
       <div class="preset">
-        <h3>JJ Lies</h3>
-        <p>One side stays. The other lifts +470 cents. The ghost in the right channel.</p>
+        <span class="preset-group">Vocal</span>
+        <h3>JJ Breeze</h3>
+        <p>The namesake. −8 / +8 cents across the whole band, short delays, Warmth gently rolling off the top. No vibrato.</p>
       </div>
       <div class="preset">
+        <span class="preset-group">Vocal</span>
         <h3>JJ Dark Vocal</h3>
         <p>Matching −300 cents, Focus down, a darker Tone and a little vibrato.</p>
       </div>
       <div class="preset">
+        <span class="preset-group">Vocal</span>
+        <h3>JJ Lies</h3>
+        <p>One side stays. The other lifts +470 cents. The ghost in the right channel.</p>
+      </div>
+      <div class="preset">
+        <span class="preset-group">Vocal</span>
+        <h3>Subtle Doubler</h3>
+        <p>±7 cents, 9 / 14 ms, Focus at 150 Hz. A second take that doesn’t announce itself; the chest of the voice stays centred.</p>
+      </div>
+      <div class="preset">
+        <span class="preset-group">Width</span>
+        <h3>Stereo Width</h3>
+        <p>Opposite-sign pitch for a classic wide micro-shift, still with a light swirl and warmth.</p>
+      </div>
+      <div class="preset">
+        <span class="preset-group">Width</span>
+        <h3>Wide Guitar</h3>
+        <p>±12 cents, 18 / 31 ms, Focus at 200 Hz and a whisper of vibrato. Spreads guitars and keys without smearing the low end.</p>
+      </div>
+      <div class="preset">
+        <span class="preset-group">Width</span>
+        <h3>Bass-Safe Width</h3>
+        <p>Everything under 300 Hz stays dry and mono; the highs get ±10 cents of width. For synths, keys and busses.</p>
+      </div>
+      <div class="preset">
+        <span class="preset-group">Width</span>
+        <h3>Haas Width</h3>
+        <p>No detune at all — just 0 / 15 ms between the sides. Width from timing alone, with the lows kept tight.</p>
+      </div>
+      <div class="preset">
+        <span class="preset-group">Width</span>
         <h3>Octave Width</h3>
         <p>Pitch L −1200, Pitch R at 0. Reads like an octave pedal across the stereo field.</p>
       </div>
       <div class="preset">
-        <h3>Deep Baritone</h3>
-        <p>Pitch −700 cents with Body and Drive for a low, growly voice. No vibrato.</p>
+        <span class="preset-group">Character</span>
+        <h3>Tape Wobble</h3>
+        <p>Shift off. A slow 0.5 Hz wow from Vibrato and soft saturation from Warmth — a tired tape machine.</p>
       </div>
       <div class="preset">
+        <span class="preset-group">Character</span>
+        <h3>Old Radio</h3>
+        <p>Shift and Vibrato off. Tone down to 1.8 kHz with plenty of Drive: small, dull and driven.</p>
+      </div>
+      <div class="preset">
+        <span class="preset-group">Character</span>
+        <h3>Seasick</h3>
+        <p>Shift off. Vibrato at 6 Hz, half wet: a fast, deep warble that won’t sit still.</p>
+      </div>
+      <div class="preset">
+        <span class="preset-group">Echo</span>
         <h3>Slapback Twang</h3>
         <p>Pitch at 0, Delay 110 / 115 ms, Focus down. One bright repeat, nothing else.</p>
+      </div>
+      <div class="preset">
+        <span class="preset-group">Echo</span>
+        <h3>50s Slap Wide</h3>
+        <p>One repeat per side, 95 ms left and 130 ms right, ±5 cents apart, with a touch of Warmth. Slapback across the stereo field.</p>
+      </div>
+      <div class="preset">
+        <span class="preset-group">FX</span>
+        <h3>Fifth Up</h3>
+        <p>Both sides +700 cents, Focus at 800 Hz, Mix 15 %. A faint harmony a fifth above, kept out of the low mids.</p>
+      </div>
+      <div class="preset">
+        <span class="preset-group">FX</span>
+        <h3>Deep Baritone</h3>
+        <p>Pitch −700 cents with Drive and a touch of Body for a low, growly voice. No vibrato.</p>
       </div>
     </div>
   </div>
@@ -656,7 +722,7 @@
       </div>
       <div class="host-card">
         <h3>Logic for iPad</h3>
-        <p>Audio Units → Gerov → jj-breeze. Same editor, same presets as the standalone app.</p>
+        <p>Audio Units → Gerov → jj-breeze. Same editor, same presets as the standalone app. It reports zero latency, so the track stays in time with the rest of the song.</p>
       </div>
       <div class="host-card">
         <h3>AUM, Loopy Pro and others</h3>

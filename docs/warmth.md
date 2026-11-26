@@ -32,7 +32,9 @@ Long-press **Drive** or **Body** on iOS for the same short help text.
 ## How to use it
 
 - **Dark vocal** — Tone down (around 2.5–3.5 kHz), a little Drive, Mix enough to hear the roll-off. **JJ Moon** uses Warmth without extra Body.
-- **Chest / baritone** — Body up as well, especially with a downward Pitch in Shift. **Deep Baritone** leans on Body + Drive; **JJ Dark Vocal** uses a lighter Mix.
+- **Gentle roll-off** — Tone around 4 kHz, Drive 25 %, Mix about a third. **JJ Breeze**.
+- **Chest / baritone** — a downward Pitch in Shift with more Drive, and Body if the low end needs weight. **Deep Baritone** leans on Drive (35 %) with only a touch of Body (10 %); **JJ Dark Vocal** gets its darkness from a lower Tone (2.8 kHz).
+- **Lo-fi** — Tone under 2 kHz, Drive up, Mix past half. **Old Radio**.
 - **Leave it off** for slap and sparkle. **Slapback Twang** and **JJ Lies** keep Warmth off so the repeat stays bright.
 
 If the vocal gets woolly, raise Tone or drop Mix before touching Shift. If a big pitch-down still feels thin, that is Body, not Tone.
